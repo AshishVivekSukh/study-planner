@@ -1,7 +1,7 @@
 {
   "name": "Topper Mode",
   "short_name": "Topper Mode",
-  "description": "Phone down. Rank up. Pomodoro timer, spaced revision and study streaks for school, NEET / JEE, college and competitive-exam students, and working people.",
+  "description": "Phone down. Rank up. Focus timer, spaced revision, lectures and PYQs, and study streaks for school, NEET / JEE, college and competitive-exam students, and working people.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
